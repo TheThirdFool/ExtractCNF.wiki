@@ -1,0 +1,2 @@
+**ExtractCNF**
+This is a short python code that extracts data from the '.CNF' binary file format used by Genie 2000. It outputs to '.txt' and other simple formats. In order to convert from '.CNF' to '.root' you can use [DanWare](https://github.com/TheThirdFool/Danware) (python also).
